@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Matrimony Groom Form</title>
+</head>
+<body>
+  <h2>Matrimony Groom Form</h2>
+  <form>
+    <fieldset>
+      <legend>Personal Details</legend>
+      <label>Full Name:</label>
+      <input type="text"   placeholder="Enter your name" >
+      <br/></br>
+      <label for="dob">Date of Birth:</label>
+      <input type="date" id="dob" name="dob" required />
+      <br/><br/>
+      <label>Height (cm):</label>
+      <input type="number"  placeholder=" for ex:175" />
+      <br/><br/>
+      <label>Complexion:</label>
+      <select>
+        <option value="">Select</option>
+        <option value="fair">Fair</option>
+        <option value="wheatish">Wheatish</option>
+        <option value="dark">Dark</option>
+      </select>
+      <br/><br/>
+    </fieldset>
+    <fieldset>
+      <legend>Background</legend>
+      <label>Religion:</label>
+      <input type="text"  placeholder="Christianity, Hinduism, Islam, etc.">
+      <br/><br/>
+      <label>Caste/Community:</label>
+      <input type="text" placeholder="Example: Brahmin">
+      <br/><br/>
+      <label >Highest Education:</label>
+      <input type="text"  placeholder="Master's in Computer Science">
+      <br/><br/>
+      <label >Profession:</label>
+      <input type="text"  placeholder="Software Engineer">
+      <br/><br/>
+      <label>Annual Income (INR):</label>
+      <input type="number" placeholder="50000">
+      <br/><br/>
+    </fieldset>
+     <fieldset>
+        <legend>Family Details</legend>
+        <label>Father name:</label>
+        <input type="text" placeholder="Enter your father name">
+     </br></br>
+     <label>Mother name:</label>
+        <input type="text" placeholder="Enter your father name">
+    </br></br>
+        <label>Siblings:</label>
+    <select>
+        <option>Select</option>
+        <option>1</option>
+        <option>2</option>
+        <option>3</option>
+      </select>
+    </br></br>
+      <label>siblings name:</label>
+        <input type="text" placeholder="Enter your siblings name">
+    </br></br>
+      </fieldset>
+    <fieldset>
+      <legend>Contact Details</legend>
+      <label>Contact Number:</label>
+      <input type="number"  placeholder="+91">
+      <br/><br/>
+      <label >Email Address:</label>
+      <input type="email" placeholder="Enter your Email Id" required />
+      <br/><br/>
+    </fieldset>
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>
